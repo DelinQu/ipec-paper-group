@@ -240,7 +240,10 @@ export class ArxivFetcherFactory {
     const attachments = item.getAttachments();
     for (const attachmentID of attachments) {
       const attachment = await Zotero.Items.getAsync(attachmentID);
-      if (attachment && attachment.attachmentContentType === "application/pdf") {
+      if (
+        attachment &&
+        attachment.attachmentContentType === "application/pdf"
+      ) {
         const filePath = await attachment.getFilePathAsync();
         if (filePath) {
           const fileExists = await IOUtils.exists(filePath);
@@ -373,4 +376,3 @@ export class ArxivFetcherFactory {
     }
   }
 }
-
