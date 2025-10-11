@@ -9,6 +9,10 @@ A Zotero plugin for automatically fetching PDF files from arXiv.
 
 ---
 
+
+https://github.com/user-attachments/assets/3bad72af-e3b6-46d9-9c67-235e7905cb13
+
+
 ## English
 
 ### Features
