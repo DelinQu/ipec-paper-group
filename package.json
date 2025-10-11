@@ -1,14 +1,14 @@
 {
-  "name": "zotero-plugin-template",
+  "name": "zotero-arxiv-pdf-fetcher",
   "type": "module",
   "version": "0.0.1",
-  "description": "Zotero Plugin Template",
+  "description": "A Zotero plugin to automatically fetch PDFs from arXiv",
   "config": {
-    "addonName": "Zotero Plugin Template",
-    "addonID": "addontemplate@euclpts.com",
-    "addonRef": "addontemplate",
-    "addonInstance": "AddonTemplate",
-    "prefsPrefix": "extensions.zotero.addontemplate"
+    "addonName": "arXiv PDF Fetcher",
+    "addonID": "arxiv-pdf-fetcher@zotero.org",
+    "addonRef": "arxivPdfFetcher",
+    "addonInstance": "ArxivPdfFetcher",
+    "prefsPrefix": "extensions.zotero.arxivPdfFetcher"
   },
   "repository": {
     "type": "git",
